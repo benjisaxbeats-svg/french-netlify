@@ -40,7 +40,7 @@ header h1{font-size:1.35rem;margin-right:auto}
 .word{background:var(--soft);border-radius:10px;padding:10px;display:flex;justify-content:space-between;gap:8px}
 [hidden]{display:none!important}
 @media(max-width:900px){.wrap{grid-template-columns:1fr}.msg{max-width:100%}}
-:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}.opt{display:block;width:100%;text-align:left;margin-top:6px}</style></head><body>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}.opt{display:block;width:100%;text-align:left;margin-top:6px}</style><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png"><meta name="theme-color" content="#0b1220"></head><body>
 <div class="wrap">
 <header><h1>Atelier Français B–C</h1><span id="stats"></span><button id="reg"></button><select id="skin" aria-label="Theme"><option value="nuit">Nuit</option><option value="metro">Métro</option><option value="cafe">Café</option><option value="riviera">Riviera</option><option value="neon">Néon</option></select></header>
 <nav class="card path" id="path" aria-label="Levels"></nav>
@@ -562,4 +562,4 @@ count();if(wins>=10)subject();else if(r&&typeof r.reply==='string')sophie(r.repl
 busy=false;$('chsend').disabled=false}
 $('chsend').onclick=chat;$('chin').onkeydown=e=>e.key==='Enter'&&chat();$('chhear').onclick=()=>speak(last);$('chnew').onclick=()=>{if(!busy)subject()};
 subject();
-</script></body></html>
+</script><script>if('serviceWorker'in navigator){navigator.serviceWorker.register('sw.js').catch(()=>{});navigator.serviceWorker.ready.then(()=>document.querySelector('header').insertAdjacentHTML('beforeend','<span class="mute">✓ Saved for offline</span>'))}</script></body></html>
